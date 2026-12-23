@@ -1,6 +1,10 @@
-# Bright Knight engine network
+# Bright Knight: files the app downloads
 
-The file the [Bright Knight](https://bright-knight-puzzles.web.app) chess app downloads the first time a player opens the analysis board or plays the computer: the neural network (NNUE) of the Arasan 27.0 chess engine by Jon Dart, copied unchanged from Arasan's own release.
+The [Bright Knight](https://bright-knight-puzzles.web.app) chess app downloads these files when a player first needs them. It uses a file only if its size and SHA-256 match those built into the app.
+
+## The chess engine's network
+
+The neural network (NNUE) of the Arasan 27.0 chess engine by Jon Dart, copied unchanged from Arasan's own release. The app downloads it the first time a player opens the analysis board or plays the computer.
 
 | | |
 |---|---|
@@ -10,4 +14,8 @@ The file the [Bright Knight](https://bright-knight-puzzles.web.app) chess app do
 | From | [jdart1/arasan-chess](https://github.com/jdart1/arasan-chess) at commit `11d445b` (release 27.0), `network/arasanv11-20261205.nnue` |
 | Licence | MIT, which Arasan's licence states for its code and its network: see [LICENSE](LICENSE) |
 
-The app uses the file only if its size and SHA-256 match.
+## The openings' voices
+
+The releases named `openings-voice-…` hold the app's opening lessons in its two coaches' voices: one file for each opening and coach, `<opening>.<coach>.bkv`. The app downloads an opening's the first time a player opens it.
+
+These files are part of the Bright Knight app and are **not** covered by the MIT licence above: © the developer of Bright Knight, all rights reserved. They are here only for the app to download. The speech was made with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0).
