@@ -14,8 +14,8 @@ The neural network (NNUE) of the Arasan 27.0 chess engine by Jon Dart, copied un
 | From | [jdart1/arasan-chess](https://github.com/jdart1/arasan-chess) at commit `11d445b` (release 27.0), `network/arasanv11-20261205.nnue` |
 | Licence | MIT, which Arasan's licence states for its code and its network: see [LICENSE](LICENSE) |
 
-## The openings' voices
+## The lessons' voices
 
-The releases named `openings-voice-…` hold the app's opening lessons in its two coaches' voices: one file for each opening and coach, `<opening>.<coach>.bkv`. The app downloads an opening's the first time a player opens it.
+The releases named `openings-voice-…` and `endgames-voice-…` hold the app's lessons in its two coaches' voices: one file for each opening or endgame and coach, `<lesson>.<coach>.bkv`. The app downloads a lesson's the first time a player opens it.
 
 These files are part of the Bright Knight app and are **not** covered by the MIT licence above: © the developer of Bright Knight, all rights reserved. They are here only for the app to download. The speech was made with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0).
